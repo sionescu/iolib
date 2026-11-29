@@ -239,8 +239,7 @@ Returns the number of bytes sent."))
 (defclass passive-socket (socket)
   ((listening :initform nil :reader socket-listening-p :type boolean)
    (external-format :initarg :external-format :reader external-format-of)
-   (active-class :initarg :active-class :reader active-class
-                 :type symbol :allocation :class))
+   (active-class :initarg :active-class :reader active-class :type symbol))
   (:default-initargs :external-format :default)
   (:documentation "Mixin class for PASSIVE(server) sockets."))
 
