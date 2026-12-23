@@ -9,10 +9,11 @@
               #+allegro          :excl
               #+(or cmu scl)     :ext
               #+(or clisp ecl)   :gray
+              #+egcl             :egcl-gray-streams
               #+(or ccl openmcl) :ccl
               #+lispworks        :stream
               #+sbcl             :sb-gray
-              #-(or abcl allegro cmu scl clisp ecl ccl openmcl lispworks sbcl)
+              #-(or abcl allegro cmu scl clisp ecl egcl ccl openmcl lispworks sbcl)
               (cl:error "Your CL implementation isn't supported."))
              (#2=gray-streams-symbols
               '(#:fundamental-stream #:fundamental-input-stream
